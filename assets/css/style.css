@@ -1,0 +1,203 @@
+/* assets/css/style.css */
+/* Military Medical Insurance (MMI) - Professional & Colorful Theme */
+/* Colors: Sky Blue (#00BFFF), Greenish Blue (#20B2AA), White, Red accents, Black text */
+
+:root {
+    --sky-blue: #00BFFF;
+    --greenish-blue: #20B2AA;
+    --white: #FFFFFF;
+    --red-accent: #FF0000;
+    --black: #1E2937;
+    --light-bg: #F8FDFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--black);
+    margin: 0;
+    padding: 0;
+}
+
+/* ====================== HEADER ====================== */
+.navbar {
+    background: linear-gradient(90deg, var(--sky-blue), var(--greenish-blue));
+    box-shadow: 0 4px 15px rgba(0, 191, 255, 0.3);
+    padding: 12px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.navbar-brand img {
+    height: 48px;
+    width: auto;
+    margin-right: 12px;
+    border-radius: 4px;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 600;
+    margin: 0 8px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #FFD700 !important; /* Gold hover for visibility */
+}
+
+/* ====================== SIDEBAR ====================== */
+.sidebar {
+    background: white;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.08);
+    height: 100vh;
+    position: fixed;
+    width: 260px;
+    padding-top: 70px;
+    overflow-y: auto;
+}
+
+.sidebar .nav-link {
+    color: var(--black);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-left: 4px solid transparent;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: #F0FAFF;
+    border-left-color: var(--sky-blue);
+    color: var(--greenish-blue);
+    font-weight: 600;
+}
+
+/* ====================== MAIN CONTENT ====================== */
+.main-content {
+    margin-left: 260px;
+    padding: 80px 30px 30px;
+    min-height: 100vh;
+}
+
+/* Beautiful Cards */
+.card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(32, 178, 170, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 191, 255, 0.18);
+}
+
+.card-header {
+    background: linear-gradient(90deg, var(--sky-blue), var(--greenish-blue));
+    color: white;
+    border-radius: 16px 16px 0 0 !important;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--greenish-blue);
+    border: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #1e9b94;
+    transform: translateY(-2px);
+}
+
+.btn-danger {
+    background-color: var(--red-accent);
+}
+
+/* Forms - Professional & Friendly */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1.5px solid #ddd;
+    padding: 10px 14px;
+    transition: all 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--sky-blue);
+    box-shadow: 0 0 0 0.25rem rgba(0, 191, 255, 0.25);
+}
+
+/* Double-Entry Highlight */
+.debit { color: var(--sky-blue); font-weight: bold; }
+.credit { color: var(--greenish-blue); font-weight: bold; }
+
+/* Tables */
+.table thead {
+    background: var(--sky-blue);
+    color: white;
+    font-weight: 600;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+/* Carousel Slides (for Dashboard KPIs) */
+.carousel-item {
+    background: linear-gradient(135deg, #ffffff, #e6f7ff);
+    border-radius: 16px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.15);
+    color: var(--black);
+}
+
+.carousel-caption {
+    position: static;
+    color: inherit;
+    text-align: left;
+    padding: 0;
+}
+
+/* Footer */
+.footer {
+    background: var(--black);
+    color: white;
+    text-align: center;
+    padding: 18px 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    position: relative;
+}
+
+/* Utility */
+.text-red { color: var(--red-accent); }
+.badge {
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .sidebar { width: 100%; position: relative; height: auto; }
+    .main-content { margin-left: 0; padding-top: 20px; }
+}
